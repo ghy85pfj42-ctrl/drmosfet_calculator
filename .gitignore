@@ -1,0 +1,6 @@
+dist/
+.vscode/
+*.exe
+*.obj
+*.pdb
+__pycache__/

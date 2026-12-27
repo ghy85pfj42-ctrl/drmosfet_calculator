@@ -1,0 +1,14 @@
+App(
+    appid="drmosfet_calculator",
+    name="Dr.MosFET Calc",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="drmosfet_calculator_app",
+    requires=["gui", "storage"],
+    stack_size=8192,
+    sources=["drmosfet_calculator.c", "calc.c", "lab.c"],
+    fap_category="Tools",
+    fap_icon="icon.png",
+    fap_version=(2, 2),
+    fap_author="Dr.MosFET",
+    fap_description="Scientific, electronics and programmer calculator",
+)
